@@ -2,7 +2,7 @@
 
 ### [Estudiante de ASIR] 🚀
 
-Soy un apasionado de la tecnología enfocado en crear soluciones eficientes y escalables. Actualmente me dedico actualmente 2025/2026 a estudiar un ciclo superior formativo de ASIR
+Soy un apasionado de la tecnología enfocado en crear soluciones eficientes y escalables. Actualmente 2025/2026 me dedico  a estudiar un ciclo superior formativo de ASIR
 ### 🛠️ Tecnologías y Herramientas
 
 | Área | Tecnologías |
