@@ -1,5 +1,4 @@
 # ¡Hola! Soy Yllán 👋
-<img width="1024" height="286" alt="image" src="https://github.com/user-attachments/assets/574698b9-283b-422c-84f9-1b2ac60f78c4" />
 
 ### [Estudiante de ASIR] 🚀
 
