@@ -2,7 +2,7 @@
 
 ### [Estudiante de ASIR] 🚀
 
-- 💼 **LinkedIn**: [linkedin.com/in/tu-usuario](https://linkedin.com/in/tu-usuario)
+- 💼 **LinkedIn**: [linkedin.com/in/tu-usuario](https://www.linkedin.com/in/yll%C3%A1n-cazorla-m%C3%A1s-227a853b9/)
   
 Soy un apasionado de la tecnología enfocado en crear soluciones eficientes y escalables. Actualmente 2025/2026 me dedico  a estudiar un ciclo superior formativo de ASIR
 ### 🛠️ Tecnologías y Herramientas
